@@ -167,5 +167,4 @@ BADASS/
 ## Author
 
 **Amine Kaddouri**  
-Student at 1337 (42 Network) — Morocco  
-[GitHub](https://github.com/Aminekaddouri)
+Student at 1337 (42 Network) — Morocco 
